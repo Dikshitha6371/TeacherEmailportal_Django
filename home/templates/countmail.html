@@ -1,0 +1,19 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h1>Email Sending report</h1>
+    <h3>Total Emails: {{total}}</h3>
+    <h3>Successfully sent : {{sent}}</h3>
+    <h3>Failed Eamils: {{failed}}</h3>
+
+    {% if failed==0%}
+    <h2>All Emails Sent Successfully</h2>
+    {% endif %}
+    <a href="{% url 'login' %}">Back to login</a>
+</body>
+</html>
